@@ -1,0 +1,4 @@
+Testing: https://apis.datos.gob.ar/georef/api/v2.0/calles.geojson
+Status: 200
+SUCCESS! URL is valid.
+First 100 chars: {"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "MultiLineString

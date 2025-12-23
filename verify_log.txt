@@ -1,0 +1,37 @@
+Starting verification...
+Total streets processed: 30472
+First street: {
+  "id": 28686,
+  "nombre": "PUNTA ARENAS",
+  "categoria": "TÚNEL",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -58.46879522884163,
+        -34.59127064748701
+      ],
+      [
+        -58.468862653603686,
+        -34.59142866605667
+      ],
+      [
+        -58.469069666393985,
+        -34.592175024686625
+      ],
+      [
+        -58.46926990799134,
+        -34.59307290153919
+      ],
+      [
+        -58.46947354120437,
+        -34.593895018602154
+      ],
+      [
+        -58.469521762587796,
+        -34.594223211112634
+      ]
+    ]
+  }
+}
+VERIFICATION SUCCESS: Data structure is correct.

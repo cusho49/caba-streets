@@ -1,0 +1,5 @@
+Fetching from: https://apis.datos.gob.ar/georef/api/calles?provincia=02&max=10&inicio=0&campos=completo
+Response status: 200
+Total: 3127
+First street keys: altura, categoria, departamento, fuente, id, localidad_censal, nombre, nomenclatura, provincia
+GEOMETRIA NOT FOUND

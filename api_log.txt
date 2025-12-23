@@ -1,0 +1,32 @@
+Fetching from: https://apis.datos.gob.ar/georef/api/calles?provincia=02&max=10&inicio=0
+Response status: 200
+Total: 3127
+Calles count: 10
+First street: {
+  "altura": {
+    "fin": {
+      "derecha": 99,
+      "izquierda": 100
+    },
+    "inicio": {
+      "derecha": 1,
+      "izquierda": 2
+    }
+  },
+  "categoria": "CALLE",
+  "departamento": {
+    "id": "02042",
+    "nombre": "Comuna 6"
+  },
+  "id": "0204201005440",
+  "localidad_censal": {
+    "id": "02000010",
+    "nombre": "Ciudad Autónoma de Buenos Aires"
+  },
+  "nombre": "FELIX LORA",
+  "nomenclatura": "FELIX LORA, Comuna 6, Ciudad Autónoma de Buenos Aires",
+  "provincia": {
+    "id": "02",
+    "nombre": "Ciudad Autónoma de Buenos Aires"
+  }
+}

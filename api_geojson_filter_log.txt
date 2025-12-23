@@ -1,0 +1,36 @@
+Fetching from: https://apis.datos.gob.ar/georef/api/v2.0/calles.geojson?provincia=02&max=10
+Status: 200
+Type: FeatureCollection
+Features count: 333025
+First feature props: {
+  "id": "020070100000055",
+  "nombre": "25 DE MAYO",
+  "fuente": "INDEC",
+  "provincia": {
+    "id": "02",
+    "nombre": "Ciudad Autónoma de Buenos Aires"
+  },
+  "departamento": {
+    "id": "02007",
+    "nombre": "Comuna 1"
+  },
+  "localidad_censal": {
+    "id": "02007010",
+    "nombre": "CABA - Comuna 1"
+  },
+  "localidad": {
+    "id": null,
+    "nombre": null
+  },
+  "categoria": "CALLE",
+  "altura": {
+    "inicio": {
+      "derecha": 1,
+      "izquierda": 2
+    },
+    "fin": {
+      "derecha": 799,
+      "izquierda": 800
+    }
+  }
+}

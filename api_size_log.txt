@@ -1,0 +1,3 @@
+Fetching HEAD from: https://apis.datos.gob.ar/georef/api/v2.0/calles.geojson?provincia=02
+Status: 200
+Content-Length: 276460827

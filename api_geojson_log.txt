@@ -1,0 +1,4 @@
+Fetching from: https://apis.datos.gob.ar/georef/api/calles?provincia=02&max=10&inicio=0&formato=geojson
+Response status: 400
+Error body: {"errores":[{"ayuda":["csv","json","shp","xml"],"codigo_interno":1002,"mensaje":"El parámetro debe tomar el valor de uno de los listados bajo la clave 'ayuda'.","nombre_parametro":"formato","ubicacion":"querystring"}]}
+
